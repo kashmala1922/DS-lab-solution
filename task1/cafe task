@@ -1,0 +1,31 @@
+include <iostream>
+using namespace std;
+
+int main() {
+	int item1,item2,item3,total;
+	int espresso=1000,cappuccino=2000,latte=3000;
+	
+	int *espressoqty=&item1,*cappuccinoqty=&item2,*latteqty=&item3;
+	
+	int *espressoprice=&espresso,*cappuccinoprice=&cappuccino,*latteprice=&latte;
+	
+	
+	cout<<"enter the quantity of espresso:";
+	cin>>*espressoqty;
+	cout<<"enter the quantity of cappuccino:";
+	cin>>*cappuccinoqty;
+	cout<<"enter the quantity of latte:";
+	cin>>*latteqty;
+	
+	total=(*espressoqty * *espressoprice)+(*cappuccinoqty * *cappuccinoprice)+(*latteqty * *latteprice);
+	
+	cout<<"total bill: "<<total<<endl;
+	
+	
+
+	
+	total=espresso+cappuccino+latte;
+	cout<<"total bill="<<total;
+	
+	return 0;
+}
